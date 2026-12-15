@@ -2,6 +2,9 @@
 
 Bài tập của [slide buổi 7](https://courses.educhanel.space/introduction-ai/2627-1/lecture-07-he-chuyen-gia-hoc-may-va-hoc-sau.html#/lec07-s09), học phần Giới thiệu Trí tuệ nhân tạo, học kỳ 1 năm học 2026–2027.
 
+**Họ và tên:** Ngô Đức Quyền  
+**MSSV:** 26022998
+
 | File | Nội dung |
 |---|---|
 | `iris_classification.py` | Chương trình mẫu của học phần, giữ nguyên |
